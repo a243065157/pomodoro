@@ -1,0 +1,29 @@
+version:
+  major: 1
+  minor: 8
+  patch_strategy: "Use v1.8/bugfix.md for bugfix records. New features bump to 1.9+. Major revamps bump to 2.0+."
+notes: |
+  Current version: v1.8 (便签窗口边缘吸附与隐藏功能)
+  
+  v1.8 Changes:
+  - 修复边缘检测不灵敏问题（使用有符号距离检测）
+  - 吸附到左右边缘时隐藏便签内容，只显示把手
+  - 减少防抖延迟提高响应速度
+  
+  v1.7 BugFix patches (记录在 docs/v1.7/bugfix.md):
+  - 改进便签窗口视觉效果 (无边框 + 透明 + 毛玻璃)
+  - 添加边缘吸附功能 (调整窗口大小方案)
+  - 修复窗口无法调整大小的问题
+  - 修复窗口初始高度过小的问题
+  - 优化窗口尺寸和布局响应式设计 (百分比布局 + 历史界面宫格)
+  
+  v1.5 BugFix patches (记录在 docs/v1.5/bugfix.md):
+  - 增强贴边把手响应 (把手宽度 40px + 轮询检测 :hover 伪类)
+  - 修复贴边隐藏后无法展开 (使用 tauri://focus 事件)
+  - 修复拖动无法取消吸附 (使用 tauri://move 事件)
+  - 便签置顶与吸附功能实现
+  
+  Version strategy:
+  - BugFix → docs/vX.Y/bugfix.md (不更新此文件的版本号，不创建独立目录)
+  - New feature → docs/v1.9/ (更新 minor 版本号)
+  - Major revamp → docs/v2.0/ (更新 major 版本号)
